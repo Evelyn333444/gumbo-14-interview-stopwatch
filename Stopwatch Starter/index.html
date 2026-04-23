@@ -10,19 +10,13 @@
 </head>
 
 <body>
-  <div id="stopwatch">
-    <h1>Stop Watch</h1>
-    <div id="timer">
-      <span class="timer__minutes">00</span>
-      :
-      <span class="timer__seconds">00</span>
-      :
-      <span class="timer__milliseconds">000</span>
-    </div>
-    <button class="stopwatch__start">Start</button>
-    <button class="stopwatch__stop">Stop</button>
-    <button class="stopwatch__reset">Reset</button>
+  <div class="stopwatch">
+  <div id="display">00:00:00</div>
+  <div class="controls">
+    <button id="startStop" onclick="toggle()">Start</button>
+    <button onclick="reset()">Reset</button>
   </div>
+</div>
 
   <script src="app.js"></script>
 </body>
